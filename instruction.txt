@@ -262,14 +262,16 @@ libc++
 -- change default terminal
     sudo ln -s /usr/bin/kitty /usr/bin/gnome-terminal
 
--- ssh keys for git
-    ssh-keygen -t ed25519 -C "bdunaeb@yandex.ru" -f ~/.ssh/git_ssh
-    maybe chmod 700 ~/.ssh
+-- ssh keys (bitwarden)
+    # [старое] ssh-keygen -t ed25519 -C "bdunaeb@yandex.ru" -f ~/.ssh/git_ssh
+    # maybe chmod 700 ~/.ssh
+    Генерируем ключи в bitwarden
     # ssh-agent включается автоматически (first_login.sh -> systemctl --user enable --now ssh-agent)
-    env = SSH_AUTH_SOCK, $XDG_RUNTIME_DIR/ssh-agent.socket
+    env = SSH_AUTH_SOCK, $HOME/.bitwarden-ssh-agent.sock
+    # [старое] env = SSH_AUTH_SOCK, $XDG_RUNTIME_DIR/ssh-agent.socket
     # ключи попадают в агент сами: stow-пакет ssh = ~/.ssh/config (AddKeysToAgent yes)
     # проверить: ssh-add -l; вручную: ssh-add -t 8h ~/.ssh/git_ssh ~/.ssh/git_lab_ssh
-    keychain 
+    # [старое] keychain 
 
 -- libvirt
     paru -S swtpm qemu qemu-full virt-manager virt-viewer dnsmasq vde2 bridge-utils openbsd-netcat libguestfs

@@ -108,7 +108,7 @@ hl.env("GDK_SCALE", "1")
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "wayland")
 hl.env("XDG_ICON_THEME", "Qogir")
 
-hl.env("SSH_AUTH_SOCK", (os.getenv("XDG_RUNTIME_DIR") or "/run/user/1000") .. "/ssh-agent.socket")
+hl.env("SSH_AUTH_SOCK", (os.getenv("HOME") .. "/.bitwarden-ssh-agent.sock"))
 
 -- █ █▄░█ █▀█ █░█ ▀█▀
 -- █ █░▀█ █▀▀ █▄█ ░█░

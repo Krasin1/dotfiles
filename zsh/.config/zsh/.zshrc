@@ -159,7 +159,6 @@ export EDITOR=nvim
 
 # system info
 fastfetch
-# ssh keys from ~/.ssh/config
-eval $(keychain --eval --quiet)
+
 # search in terminal on ctrl+r ctrl+t alt+c
 source <(fzf --zsh)
