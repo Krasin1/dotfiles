@@ -266,6 +266,9 @@ libc++
     # [старое] ssh-keygen -t ed25519 -C "bdunaeb@yandex.ru" -f ~/.ssh/git_ssh
     # maybe chmod 700 ~/.ssh
     Генерируем ключи в bitwarden
+    config:
+        Host *
+            IdentityAgent ~/.bitwarden-ssh-agent.sock
     # ssh-agent включается автоматически (first_login.sh -> systemctl --user enable --now ssh-agent)
     env = SSH_AUTH_SOCK, $HOME/.bitwarden-ssh-agent.sock
     # [старое] env = SSH_AUTH_SOCK, $XDG_RUNTIME_DIR/ssh-agent.socket
