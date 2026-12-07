@@ -134,4 +134,11 @@ hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("special"))
 -- hl.bind(mainMod .. " + U", hl.dsp.layout("togglesplit"))
 
 -- Make windows in current workspace equal
-hl.bind(mainMod .. " + equal", hl.dsp.exec_cmd([==[hyprctl -j clients | jq -r --argjson ws "$(hyprctl -j activeworkspace | jq .id)" '.[] | select(.workspace.id == $ws) | .address' | xargs -I{} sh -c 'hyprctl dispatch focuswindow address:{}; hyprctl dispatch splitratio exact 1']==]))
+hl.bind(mainMod .. " + equal", function()
+    local ws = hl.get_active_workspace()
+    if not ws then return end
+    for _, win in ipairs(hl.get_workspace_windows(ws)) do
+        hl.dispatch(hl.dsp.focus({ window = win }))
+        hl.dispatch(hl.dsp.layout("splitratio 1 exact"))
+    end
+end)
