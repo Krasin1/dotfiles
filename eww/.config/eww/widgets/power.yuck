@@ -79,7 +79,7 @@ RMB: Meme"
             (power_button 
                 :icon "󰍃" 
                 :text "Logout" 
-                :command "hyprctl dispatch exit"
+                :command "hyprctl dispatch 'hl.dsp.exit()'"
                 :icon-color "#F39C12"
             )
             (power_button 

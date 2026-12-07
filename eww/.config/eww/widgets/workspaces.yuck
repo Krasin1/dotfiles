@@ -10,7 +10,7 @@
         (for id in {jq(workspaces, '[.[] | select(.monitor_name == "${mon_name}") | .workspace_id]')}
             (eventbox
                 :cursor "pointer"
-                :onclick "hyprctl dispatch workspace ${id}"
+                :onclick "hyprctl dispatch 'hl.dsp.focus({workspace = ${id}})'"
                 (box 
                     :space-evenly false
                     :halign "center"
