@@ -80,12 +80,12 @@ hl.on("hyprland.start", function()
     fi]])
 
     -- NOTE: If found nvidia - this is PC, else laptop
-    hl.exec_cmd([[if command -v nvidia-smi >/dev/null 2>&1; then
-        sudo -E env WAYLAND_DISPLAY="$WAYLAND_DISPLAY" XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" QT_QPA_PLATFORM=wayland nvidia-settings \
-            -a "[gpu:0]/GPUFanControlState=1" \
-            -a "[fan:0]/GPUTargetFanSpeed=60" \
-            -a "[fan:1]/GPUTargetFanSpeed=60"
-    fi]])
+    -- hl.exec_cmd([[if command -v nvidia-smi >/dev/null 2>&1; then
+    --     sudo -E env WAYLAND_DISPLAY="$WAYLAND_DISPLAY" XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" QT_QPA_PLATFORM=wayland nvidia-settings \
+    --         -a "[gpu:0]/GPUFanControlState=1" \
+    --         -a "[fan:0]/GPUTargetFanSpeed=60" \
+    --         -a "[fan:1]/GPUTargetFanSpeed=60"
+    -- fi]])
 end)
 
 -- █▀▀ █▄░█ █░█
