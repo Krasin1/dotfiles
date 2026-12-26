@@ -19,5 +19,6 @@ ranger - либо разобраться с файлами по умолчани
 когда-нибудь undervolt видюхи
 xdotool
 mtp - подключить android 
+сделать бинды для переключения аудио источкиков и выходов
 
 libayatana-appindicator for rustdesk check ????
