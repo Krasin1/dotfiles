@@ -71,7 +71,7 @@ hl.on("hyprland.start", function()
         followWorkspace:remove()
     end, { timeout = 5000, type = "oneshot" })
     hl.exec_cmd(home .. "/.config/eww/launch_bar") -- eww bar
-    hl.exec_cmd("/opt/v2rayn-bin/v2rayN")
+    hl.exec_cmd("/opt/Throne/Throne")
 
     -- NOTE: if laptop : enable gestures + bind right ctrl to windows key
     hl.exec_cmd([[if grep -q -i "touchpad\|synaptics" /proc/bus/input/devices; then

@@ -108,7 +108,7 @@ paru -S \
     yazi ffmpeg 7zip jq poppler fd ripgrep fzf zoxide resvg imagemagick ueberzugpp \
     zathura zathura-pdf-poppler \
     firefox \
-    hiddify \
+    throne-bin \
     polkit polkit-gnome \
     vesktop-bin qdirstat-bin \
 
@@ -177,7 +177,7 @@ zathura zathura-pdf-poppler chromium
 
 arcolinux-logout betterlockscreen 
 
-hiddify
+throne-bin
 
 grimblast-git swappy -- wayland
 flameshot -- x11
