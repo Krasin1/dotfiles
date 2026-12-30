@@ -2,7 +2,7 @@
 
 /* ROOT - VARS */
 *|*:root {
- --tab-min-height:      25px !important; /* adjust */
+ --tab-min-height:      30px !important; /* adjust */
  --tab-min-width:       60px !important; /* adjust */
 }
 
@@ -22,6 +22,7 @@
     content: counter(tab-number);
     margin-inline-end: 5px; /* Adjust spacing as needed */
     margin-inline-start: -10px;
+    font-size: 16px;
     /* font-weight: bold; /* Optional: make the number bold */ */
     /* color: #888; /* Optional: change the color */ */
 }
@@ -41,4 +42,8 @@
 * 
 {
     font-family: Cascadia Code, monospace !important;
+}
+
+.tab-text {
+    font-size: 16px !important; /* Измените на нужный размер */
 }
